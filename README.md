@@ -104,49 +104,6 @@ sudo apt install libtesseract-dev
 brew install tesseract
 ```
 
----
-
-# 📁 **Estructura recomendada del proyecto**
-
-```
-CarwashAgent/
-│
-├── sort/
-│   ├── __init__.py
-│   ├── sort.py
-│
-├── util.py
-├── carwash_agent.py
-│
-├── yolov8m.pt
-├── yolov8n_license_plate.pt
-│
-├── placas_detectadas.txt
-├── selected_camera.txt
-│
-└── README.md
-```
-
----
-
-# 🧪 **Dataset**
-
-El dataset se almacena externamente en Google Drive para su revisión.
-
-Debe incluir:
-
-```
-dataset/
-   images/
-   videos/
-   labels/ (opcional si hay YOLO annotations)
-   README_dataset.txt
-```
-
-📌 **Enlace al dataset:** *(insertar aquí el link del Drive)*
-
----
-
 # ▶️ **Cómo ejecutar el programa**
 
 Una vez instaladas las dependencias:
@@ -167,14 +124,7 @@ python carwash_agent.py
 
 # 👤 **Autor**
 
-Proyecto desarrollado por: **(Tu nombre)**
-Universidad: **(Tu institución)**
+Proyecto desarrollado por: **Fredy Ortiz, Juan Bahamon, Carlos Bahamon**
+Universidad: **Universidad de Ibague**
 Año: **2025**
 
----
-
-# Si quieres…
-
-Puedo generarte también una **versión en formato IEEE**, o un **archivo README_dataset.md** separado para el dataset.
-
-¿Quieres eso también?
